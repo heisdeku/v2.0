@@ -20,7 +20,7 @@ const { section, resumeUrl } = Astro.props;
   class="px-gutter grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-12 border-t border-line py-[clamp(64px,8vw,120px)]"
 >
   <Heading value={section.heading} size="XS" />
-  <div class="col-span-2 flex flex-col gap-14">
+  <div class="flex flex-col gap-14 span:col-span-2">
     <div class="flex max-w-[62ch] flex-col gap-4 text-[13px] leading-[1.6] text-ink-soft md:text-[15px]">
       <PortableText value={section.body} />
     </div>

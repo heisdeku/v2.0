@@ -2,6 +2,9 @@
 @import "lenis/dist/lenis.css";
 
 @theme {
+  /* The width at which a px-gutter auto-fit grid of minmax(280px) columns with a
+     48px gap fits a second column; col-span-2 below it only creates overflow. */
+  --breakpoint-span: 661px;
   --font-sans: var(--font-geist);
   --font-mono: var(--font-geist-mono);
 
@@ -419,6 +422,7 @@ details[open]:not([data-closing]) .accordion-bar {
 }
 .rotate-ruler {
   position: absolute;
+  left: 0; /* keep the nowrap twin from running past the viewport edge */
   visibility: hidden;
   pointer-events: none;
   white-space: nowrap;

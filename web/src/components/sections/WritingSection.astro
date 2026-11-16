@@ -41,7 +41,7 @@ const hasAside = section.heading?.text || section.link;
       )}
     </div>
   )}
-  <div class:list={["dim-siblings flex flex-col", !stacked && "col-span-2"]}>
+  <div class:list={["dim-siblings flex flex-col", !stacked && "span:col-span-2"]}>
     {posts.map((post) => {
       const Tag = post.comingSoon ? "div" : "a";
       const date = stacked

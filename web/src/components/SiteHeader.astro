@@ -49,7 +49,7 @@ const activeKey = settings.navigation?.find(
       <span>{settings.availabilityLabel ?? "Available for work"}</span>
     </div>
   )}
-  <nav class="flex basis-full gap-x-4.5 whitespace-nowrap max-md:mt-3 md:ml-auto md:basis-auto">
+  <nav class="flex basis-full gap-x-4.5 whitespace-nowrap max-[359px]:gap-x-2 max-md:mt-3 md:ml-auto md:basis-auto">
     {settings.navigation?.map((link) => (
       <SmartLink
         link={link}
